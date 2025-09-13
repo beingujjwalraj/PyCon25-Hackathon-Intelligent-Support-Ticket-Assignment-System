@@ -1,0 +1,178 @@
+{
+  "agents": [
+    {
+      "agent_id": "A001",
+      "name": "Sarah Johnson",
+      "skills": ["python", "django", "database", "api", "debugging"],
+      "experience_level": "senior",
+      "availability": "full_time",
+      "current_workload": 3,
+      "max_capacity": 8,
+      "specialization": "backend_development",
+      "response_time_avg": 2.5,
+      "resolution_rate": 0.92
+    },
+    {
+      "agent_id": "A002", 
+      "name": "Mike Chen",
+      "skills": ["javascript", "react", "frontend", "css", "ui_ux"],
+      "experience_level": "mid",
+      "availability": "full_time",
+      "current_workload": 5,
+      "max_capacity": 6,
+      "specialization": "frontend_development",
+      "response_time_avg": 1.8,
+      "resolution_rate": 0.88
+    },
+    {
+      "agent_id": "A003",
+      "name": "Emily Rodriguez",
+      "skills": ["python", "machine_learning", "data_analysis", "pandas", "numpy"],
+      "experience_level": "senior",
+      "availability": "part_time",
+      "current_workload": 2,
+      "max_capacity": 4,
+      "specialization": "data_science",
+      "response_time_avg": 3.2,
+      "resolution_rate": 0.95
+    },
+    {
+      "agent_id": "A004",
+      "name": "David Kim",
+      "skills": ["devops", "docker", "kubernetes", "aws", "monitoring"],
+      "experience_level": "senior",
+      "availability": "full_time",
+      "current_workload": 4,
+      "max_capacity": 7,
+      "specialization": "devops",
+      "response_time_avg": 2.1,
+      "resolution_rate": 0.90
+    },
+    {
+      "agent_id": "A005",
+      "name": "Lisa Wang",
+      "skills": ["python", "flask", "api", "testing", "documentation"],
+      "experience_level": "junior",
+      "availability": "full_time",
+      "current_workload": 1,
+      "max_capacity": 5,
+      "specialization": "backend_development",
+      "response_time_avg": 4.5,
+      "resolution_rate": 0.75
+    },
+    {
+      "agent_id": "A006",
+      "name": "Alex Thompson",
+      "skills": ["javascript", "nodejs", "mongodb", "api", "microservices"],
+      "experience_level": "mid",
+      "availability": "full_time",
+      "current_workload": 3,
+      "max_capacity": 6,
+      "specialization": "fullstack_development",
+      "response_time_avg": 2.8,
+      "resolution_rate": 0.85
+    }
+  ],
+  "tickets": [
+    {
+      "ticket_id": "T001",
+      "title": "Django API endpoint returning 500 error",
+      "description": "Our Django REST API is throwing 500 internal server errors when processing POST requests to /api/users endpoint. The error occurs intermittently and seems related to database connection issues.",
+      "priority": "high",
+      "category": "backend_development",
+      "timestamp": "2024-01-15T10:30:00Z",
+      "estimated_complexity": "medium",
+      "tags": ["django", "api", "database", "error"]
+    },
+    {
+      "ticket_id": "T002",
+      "title": "React component not rendering properly",
+      "description": "The user dashboard component in React is not displaying user data correctly. The component loads but shows empty state even when data is available from the API.",
+      "priority": "medium",
+      "category": "frontend_development", 
+      "timestamp": "2024-01-15T11:15:00Z",
+      "estimated_complexity": "low",
+      "tags": ["react", "frontend", "component", "rendering"]
+    },
+    {
+      "ticket_id": "T003",
+      "title": "Machine learning model performance degradation",
+      "description": "Our recommendation model's accuracy has dropped from 85% to 72% over the past week. Need to investigate data drift and retrain the model.",
+      "priority": "high",
+      "category": "data_science",
+      "timestamp": "2024-01-15T12:00:00Z",
+      "estimated_complexity": "high",
+      "tags": ["machine_learning", "model", "performance", "data_drift"]
+    },
+    {
+      "ticket_id": "T004",
+      "title": "Docker container failing to start in production",
+      "description": "Production deployment is failing because Docker containers are not starting properly. Getting 'container exited with code 1' errors.",
+      "priority": "critical",
+      "category": "devops",
+      "timestamp": "2024-01-15T12:30:00Z",
+      "estimated_complexity": "medium",
+      "tags": ["docker", "deployment", "production", "container"]
+    },
+    {
+      "ticket_id": "T005",
+      "title": "Flask API documentation needs updating",
+      "description": "The API documentation for our Flask endpoints is outdated and missing several new endpoints. Need to update Swagger documentation.",
+      "priority": "low",
+      "category": "backend_development",
+      "timestamp": "2024-01-15T13:00:00Z",
+      "estimated_complexity": "low",
+      "tags": ["flask", "documentation", "api", "swagger"]
+    },
+    {
+      "ticket_id": "T006",
+      "title": "CSS styling issues on mobile devices",
+      "description": "The responsive design is broken on mobile devices. Text is overlapping and buttons are not clickable on smaller screens.",
+      "priority": "medium",
+      "category": "frontend_development",
+      "timestamp": "2024-01-15T13:30:00Z",
+      "estimated_complexity": "medium",
+      "tags": ["css", "responsive", "mobile", "ui_ux"]
+    },
+    {
+      "ticket_id": "T007",
+      "title": "Kubernetes pod scaling issues",
+      "description": "Auto-scaling is not working properly in our Kubernetes cluster. Pods are not scaling up during high traffic periods.",
+      "priority": "high",
+      "category": "devops",
+      "timestamp": "2024-01-15T14:00:00Z",
+      "estimated_complexity": "high",
+      "tags": ["kubernetes", "scaling", "monitoring", "performance"]
+    },
+    {
+      "ticket_id": "T008",
+      "title": "Data pipeline processing errors",
+      "description": "Our ETL pipeline is failing to process large datasets. Getting memory errors and timeouts during data transformation steps.",
+      "priority": "high",
+      "category": "data_science",
+      "timestamp": "2024-01-15T14:30:00Z",
+      "estimated_complexity": "high",
+      "tags": ["data_pipeline", "etl", "pandas", "performance"]
+    },
+    {
+      "ticket_id": "T009",
+      "title": "Node.js microservice communication issues",
+      "description": "Microservices are not communicating properly. Getting connection timeouts and 503 errors between services.",
+      "priority": "critical",
+      "category": "fullstack_development",
+      "timestamp": "2024-01-15T15:00:00Z",
+      "estimated_complexity": "high",
+      "tags": ["nodejs", "microservices", "communication", "timeout"]
+    },
+    {
+      "ticket_id": "T010",
+      "title": "Unit tests failing in CI/CD pipeline",
+      "description": "Several unit tests are failing in our continuous integration pipeline. Need to fix the failing tests and ensure they pass.",
+      "priority": "medium",
+      "category": "backend_development",
+      "timestamp": "2024-01-15T15:30:00Z",
+      "estimated_complexity": "low",
+      "tags": ["testing", "ci_cd", "python", "unit_tests"]
+    }
+  ]
+}

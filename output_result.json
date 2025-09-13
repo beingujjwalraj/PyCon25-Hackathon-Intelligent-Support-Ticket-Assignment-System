@@ -1,0 +1,176 @@
+{
+  "assignments": [
+    {
+      "ticket_id": "T009",
+      "assigned_agent_id": "A006",
+      "rationale": "Excellent skill match (0.91); Low current workload; Specialized in fullstack_development",
+      "assignment_score": 0.85,
+      "skill_match_score": 0.911,
+      "workload_impact": 0.5
+    },
+    {
+      "ticket_id": "T004",
+      "assigned_agent_id": "A004",
+      "rationale": "Excellent skill match (1.07); Low current workload; Specialized in devops",
+      "assignment_score": 0.924,
+      "skill_match_score": 1.067,
+      "workload_impact": 0.571
+    },
+    {
+      "ticket_id": "T003",
+      "assigned_agent_id": "A003",
+      "rationale": "Excellent skill match (0.71); Senior agent for complex issue; Specialized in data_science",
+      "assignment_score": 0.757,
+      "skill_match_score": 0.711,
+      "workload_impact": 0.5
+    },
+    {
+      "ticket_id": "T007",
+      "assigned_agent_id": "A004",
+      "rationale": "Excellent skill match (1.13); Senior agent for complex issue; Specialized in devops",
+      "assignment_score": 0.932,
+      "skill_match_score": 1.133,
+      "workload_impact": 0.714
+    },
+    {
+      "ticket_id": "T008",
+      "assigned_agent_id": "A003",
+      "rationale": "Excellent skill match (0.76); Senior agent for complex issue; Specialized in data_science",
+      "assignment_score": 0.745,
+      "skill_match_score": 0.756,
+      "workload_impact": 0.75
+    },
+    {
+      "ticket_id": "T001",
+      "assigned_agent_id": "A001",
+      "rationale": "Excellent skill match (1.24); Low current workload; Specialized in backend_development",
+      "assignment_score": 0.996,
+      "skill_match_score": 1.24,
+      "workload_impact": 0.375
+    },
+    {
+      "ticket_id": "T006",
+      "assigned_agent_id": "A002",
+      "rationale": "Excellent skill match (1.02); Specialized in frontend_development",
+      "assignment_score": 0.803,
+      "skill_match_score": 1.022,
+      "workload_impact": 0.833
+    },
+    {
+      "ticket_id": "T002",
+      "assigned_agent_id": "A006",
+      "rationale": "Best available match",
+      "assignment_score": 0.514,
+      "skill_match_score": 0.311,
+      "workload_impact": 0.667
+    },
+    {
+      "ticket_id": "T010",
+      "assigned_agent_id": "A005",
+      "rationale": "Excellent skill match (0.72); Low current workload; Specialized in backend_development",
+      "assignment_score": 0.687,
+      "skill_match_score": 0.72,
+      "workload_impact": 0.2
+    },
+    {
+      "ticket_id": "T005",
+      "assigned_agent_id": "A005",
+      "rationale": "Excellent skill match (1.36); Low current workload; Specialized in backend_development",
+      "assignment_score": 0.899,
+      "skill_match_score": 1.36,
+      "workload_impact": 0.4
+    }
+  ],
+  "analytics": {
+    "total_tickets": 10,
+    "total_agents": 6,
+    "assigned_tickets": 10,
+    "unassigned_tickets": 0,
+    "assignment_rate": 1.0,
+    "average_assignment_score": 0.8107,
+    "workload_distribution": {
+      "A001": {
+        "current_workload": 4,
+        "max_capacity": 8,
+        "utilization_rate": 0.5
+      },
+      "A002": {
+        "current_workload": 6,
+        "max_capacity": 6,
+        "utilization_rate": 1.0
+      },
+      "A003": {
+        "current_workload": 4,
+        "max_capacity": 4,
+        "utilization_rate": 1.0
+      },
+      "A004": {
+        "current_workload": 6,
+        "max_capacity": 7,
+        "utilization_rate": 0.8571428571428571
+      },
+      "A005": {
+        "current_workload": 3,
+        "max_capacity": 5,
+        "utilization_rate": 0.6
+      },
+      "A006": {
+        "current_workload": 5,
+        "max_capacity": 6,
+        "utilization_rate": 0.8333333333333334
+      }
+    },
+    "skill_utilization": {
+      "javascript": 3,
+      "nodejs": 2,
+      "mongodb": 2,
+      "api": 5,
+      "microservices": 2,
+      "devops": 2,
+      "docker": 2,
+      "kubernetes": 2,
+      "aws": 2,
+      "monitoring": 2,
+      "python": 5,
+      "machine_learning": 2,
+      "data_analysis": 2,
+      "pandas": 2,
+      "numpy": 2,
+      "django": 1,
+      "database": 1,
+      "debugging": 1,
+      "react": 1,
+      "frontend": 1,
+      "css": 1,
+      "ui_ux": 1,
+      "flask": 2,
+      "testing": 2,
+      "documentation": 2
+    },
+    "priority_coverage": {
+      "total": {
+        "high": 4,
+        "medium": 3,
+        "critical": 2,
+        "low": 1
+      },
+      "assigned": {
+        "critical": 2,
+        "high": 4,
+        "medium": 3,
+        "low": 1
+      }
+    }
+  },
+  "timestamp": "2025-09-13T17:36:21.244305",
+  "system_info": {
+    "version": "1.0.0",
+    "algorithm": "Intelligent Multi-Factor Assignment",
+    "weights": {
+      "skill_match": 0.4,
+      "workload_balance": 0.3,
+      "priority_optimization": 0.2,
+      "experience_fit": 0.1
+    }
+  }
+}

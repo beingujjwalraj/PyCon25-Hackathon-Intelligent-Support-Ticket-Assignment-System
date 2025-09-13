@@ -1,0 +1,23 @@
+# PyCon25 Hackathon: Intelligent Support Ticket Assignment System
+# Core dependencies for the assignment system
+
+# Data processing and analysis
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Machine learning and NLP (optional for advanced features)
+scikit-learn>=1.0.0
+nltk>=3.7
+
+# Performance and optimization
+numba>=0.56.0
+
+# Utilities
+python-dateutil>=2.8.0
+typing-extensions>=4.0.0
+
+# Development and testing
+pytest>=6.0.0
+pytest-cov>=3.0.0
+black>=22.0.0
+flake8>=4.0.0
