@@ -339,9 +339,8 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📞 Contact
 
 For questions about this project, please contact:
-- **GitHub**: [Your GitHub Profile]
-- **Email**: [Your Email]
-- **LinkedIn**: [Your LinkedIn Profile]
+- **Email**: [ujjwalrajbgis@gmail.com]
+- **LinkedIn**: [https://www.linkedin.com/in/beingujjwalraj/]
 
 ---
 
